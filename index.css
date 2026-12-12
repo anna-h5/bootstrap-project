@@ -1,0 +1,113 @@
+ /* Color Platte:#cbf078,#f8f398,#f1b963,#e46161*/
+ .navbar{
+    background-color: #f1b963;
+      text-transform: uppercase;
+ }
+.nav-link:hover {
+ font-weight: bold;
+ border: 2px solid #ff6f3c;
+ background-color: #ff6f3c;
+ color: antiquewhite;
+}
+
+header {
+    height: 600px;
+    width: 100%;
+    text-align: center;
+     background-image:url("class.jpg");
+    background-size: auto;
+    background-position:center ;
+    background-repeat:no-repeat;
+     font-family: monospace;
+}
+
+.specialtext{
+    background-color: rgb(255, 226, 131);
+    color: rgb(78, 44, 44);
+    display: inline-block;
+    opacity: 75%;  
+     font-family: monospace;
+}
+
+.service-section h2{
+    margin-top:5px;
+    text-align: center;
+    
+}
+
+.service-item {
+    margin-top:10px;
+    margin-bottom: 15px;
+    min-height:550px;
+    background-color: rgb(247, 193, 174);
+    position: relative;
+    font-family: monospace;
+}
+.service {
+margin-top: 10px;
+height:450px;
+width: 100%;
+overflow: hidden;
+}
+
+.service-item-img{
+    height:100%;
+    width: 100%;
+    object-fit: cover;
+    transition: .7s;
+}
+.service-item img:hover {
+transform: scale(1.2);}
+
+.my-team {
+    height: auto;
+    border: 2px solid #e29c74;
+    background-color: #e29c74;
+    padding: 15px;
+}
+
+.small-column h1 {
+    color: #522b0b;
+}
+
+.small-column p {
+    color: white;
+}
+
+.card:hover {
+    border: 3px solid #e29c74;
+    transition: .7s;
+    transform: scale(1.05);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.contact-section{
+    text-align: center;
+}
+.company-info{
+    color:white;
+    background-color: #e29c74;
+
+}
+
+.form-column {
+background-color: #e29c74;}
+
+
+.ul {
+list-style: none;
+}
+
+.d-flex{
+ color:#3d0902;
+ font-family: 'Courier New', Courier, monospace;
+    }
+.contact-section{
+color:#3d0902;
+ font-family: 'Courier New', Courier, monospace;
+
