@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>Client Name</title>
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        
+        <link rel="stylesheet" type="text/css" href="index.css" />
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <!--Start of Navbar-->
+      
+        <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link  aria-current="page" href="#">Home</a>
+             </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Services</a>
+             </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Team</a>
+              </li>
+              <li class="nav-item">
+             <a class="nav-link" href="#">Contact</a>
+             </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+        <!--End of Navbar-->
+<!--Start of header-->
+<header class="d-flex align-item-center">
+    <div class="container">
+         <h1 class="specialtext">Unlock learning to unlock your best self.</h1>
+         <p class="specialtext">Access Alliance is dedicated to ensuring equitable access to education for individuals from underserved and marginalized communities, empowering them to reach their full potential.</p>   
+    <button type="button"
+    class="btn btn-primary">Learn More</button>
+    <button type="button"
+    class="btn btn-success">Donate</button>
+          </div>
+         
+          </header>
+<!--End of header-->
+
+
+<!--start of services-->
+    <section class="services-section container" id="service-section">
+    <h2> Our Services </h2>
+    
+    <div class="row">
+        <div class="service-item col-lg-3 col-sm-6">
+            <div class="service">
+            <a href="#">
+                <img src="https://rightsofnature.org.ph/wp-content/uploads/2022/03/advocacy-campaign-examples-for-students-rights-of-nature-Philippines.jpg" alt="advocacy and awareness">
+            </a>
+               
+
+            </div>
+           <p> Advocating for policies and practices that recognize and address the intersecting forms of discrimination faced by marginalized communities.Raising awareness about the importance of intersectionality in promoting gender equality and social justice.</p>
+        </div>
+
+        <div class="service-item col-lg-3 col-sm-6">
+            <div class="service">
+            <a href="#">
+                <img src="https://blogs.uml.edu/csp/wp-content/uploads/sites/25/2019/02/rawpixel-983726-unsplash.jpg" alt=Research and Analysis">
+            </a>
+                </div>
+                <p>Conducting research and analysis on the intersecting forms of discrimination and inequality faced by marginalized communities. Producing reports and publications that inform policy advocacy and community organizing efforts. </p>
+        </div>
+
+        <div class="service-item col-lg-3 col-sm-6">
+              <div class="service">
+            <a href="#">
+                <img src="https://s3.amazonaws.com/cms.ipressroom.com/173/files/201811/5c1051ea2cfac2673b13f006_teen_civic/teen_civic_mid.jpg" alt="Community Engagement and Education">
+            </a>
+                
+                </div
+
+                <p>Facilitating workshops, discussions, and training on intersectionality and its relevance to issues of gender equality, racial justice, LGBTQIA+ rights, and more. Providing resources and tools for individuals and organizations to incorporate intersectionality into their activism and advocacy work.</p>
+
+        </div>
+
+        <div class="service-item col-lg-3 col-sm-6">
+            <div class="service">
+                 <a href="#">
+                <img src="https://thumbs.dreamstime.com/b/below-students-holding-hands-university-friends-support-unity-higher-education-happy-people-community-college-478888197.jpg" alt="Support and Solidarity">
+                </a>
+                </div>
+                <p>support services and resources for individuals at the intersections of multiple marginalized identities, including peer support groups and counseling. Building solidarity across diverse communities through coalition-building, mutual aid initiatives, and allyship efforts.</p>
+
+
+        </div>
+
+    </div> 
+    </section>
+
+<!--End of services-->
+
+<!--Start of team-->
+<section class="my-team container-fluid" id="team-section">
+    <div class="row">
+        <div class="col-md-3 small-column d-flex flex-column align-items-center justify-content-center">
+            <h1>Our</h1>
+            <h1>Team</h1>
+            <p>Hear from the people who care about you.</p>
+                    
+        </div><!--end of side column-->
+
+        <div class="col-md-9 main-column">
+            <div class="row g-5">
+                <div class="col-12 col-md-4 d-flex align-items-center justify-content-center">
+
+                    <!--Your Card will go here:-->
+                        <div class="card h-100" style="width: 18rem;">
+                        <img src="https://www.cumanagement.com/sites/default/files/2019-02/Woman-CEO.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                 <h5 class="card-title">Natalie . L</h5>
+                                <p class="card-text">Hi, I am the founder and current CEO of Education Access Alliance. I discovered this idea when I noticed that college students were more likely to face challenges and conceal their struggles. This realization sparked a passion in me to create a platform that not only supports students in overcoming these obstacles but also fosters a community of understanding and collaboration.</p>
+                               
+                             </div>
+                            </div>
+                    <!--Make sure your card is above this comment--> 
+
+                </div><!--end of first col-->
+
+                
+                <div class="col-12 col-md-4 d-flex align-items-center justify-content-center">
+                    <!--Your Card will go here:-->
+                        <div class="card h-100" style="width: 18rem;">
+                        <img src="https://www.curriculumassociates.com/_next/image?url=https%3A%2F%2Fcdn.bfldr.com%2FLS6J0F7%2Fat%2Frwsrphkhf87t8mqbcnkr37bv%2Fpodcast-slide.png%3Fauto%3Dwebp%26format%3Dpng&w=3840&q=75" 
+                        class="card-img-top" alt="...">
+                            <div class="card-body">
+                                 <h5 class="card-title">Lia .D</h5>
+                                <p class="card-text">Hi, I'm an educator who has been with this organization for about 10 years. Throughout my time here, I have witnessed countless transformations in both students and the educational landscape. It has been incredibly rewarding to contribute to their growth and success.</p>
+
+                             </div>
+                            </div>
+
+                    <!--Make sure your card is above this comment--> 
+                            
+                </div> <!--end of second col-->
+
+                
+                <div class="col-12 col-md-4 d-flex align-items-center justify-content-center">
+
+                    <!--Your Card will go here:-->
+                        <div class="card h-100" style="width: 18rem;">
+                        <img src="https://www.netsuite.com/portal/assets/img/business-articles/accounting-software/bnr-chief-financial-officer-cfo.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                 <h5 class="card-title">David.R </h5>
+                                <p class="card-text">Hello, I'm the CFO. With my assistance with general corporate profits, I hope to maximize student outcomes, balance a variety of funding sources, and guaranty institutional longevity. I think we can build a sustainable environment that supports both academic excellence and financial health by strengthening our financial strategies and cultivating strong partnerships with stakeholders. By working together, we can overcome obstacles and take advantage of chances to improve every student's educational experience.</p>
+                              
+                             </div>
+                            </div>
+
+                    <!--Make sure your card is above this comment--> 
+
+                </div><!--end of third col-->
+            </div>
+        </div><!--end of main column-->
+    </div> <!--end of main row-->
+</section>
+
+
+<!--End of team-->
+
+    <!--start of form-->
+        <section class="container contact-section mt-3" id="contact-section">
+            <h2>Contact Us</h2>
+            
+            <div class="row">
+                <div class="col-md-4 company-info d-flex flex-column justify-content-center align-items-center p-3">
+                    <h3 class="mb-4">We Would Love To Hear From You</h3>
+                    <ul>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Google Material Icons by Material Design Authors - https://github.com/material-icons/material-icons/blob/master/LICENSE --><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24c1.12.37 2.33.57 3.57.57c.55 0 1 .45 1 1V20c0 .55-.45 1-1 1c-9.39 0-17-7.61-17-17c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1c0 1.25.2 2.45.57 3.57c.11.35.03.74-.25 1.02z"/></svg>
+                            555-444-3333
+                        </li>
+
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Google Material Icons by Material Design Authors - https://github.com/material-icons/material-icons/blob/master/LICENSE --><path fill="currentColor" d="M19 10c1.13 0 2.16-.39 3-1.02V18c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2h10.1c-.06.32-.1.66-.1 1c0 1.48.65 2.79 1.67 3.71L12 11L5.3 6.81a.85.85 0 1 0-.9 1.44l7.07 4.42c.32.2.74.2 1.06 0l4.77-2.98c.54.19 1.1.31 1.7.31m-3-5c0 1.66 1.34 3 3 3s3-1.34 3-3s-1.34-3-3-3s-3 1.34-3 3"/></svg> info@educate.org
+                        </li>
+
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><!-- Icon from Fluent Emoji High Contrast by Microsoft Corporation - https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE --><g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"><path d="M8 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12.114A12 12 0 0 0 22.37 19c-1.408 0-2.752.25-3.98.706C17.136 16.948 14.076 15 10.5 15c-.87 0-1.71.115-2.5.33zm12.5 3.5a4.5 4.5 0 1 1-9 0a4.5 4.5 0 0 1 9 0"/><path d="M5 4a2 2 0 0 1 2-2h18a2 2 0 0 1 2 2v24a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zm2 2a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/></g></svg>
+                        
+                            789 Opportunity Avenue, Access City, USA 54321
+                        </li>
+                    </ul>
+                      
+                </div>
+
+                <div class="col-md-8 form-column">
+                    <form>
+                        <div class="row">
+                            <div class="col-sm-6 mt-3 mb-3">
+                                <label class="form-label" for="firstName">First Name</label>
+                                
+                                <input type="text" class="form-control" name="name">
+                            </div>
+
+                            <div class="col-sm-6 mt-3 mb-3">
+                                <label class="form-label" for="lastName">Last Name</label>
+                                
+                                <input type="text" class="form-control" name="lastName">
+                            </div>
+
+                            <div class="col-sm-6 mb-3">
+                                <label class="form-label" for="email" >Email</label>
+                                
+                                <input type="email" class="form-control" name="email">     
+                            </div>
+
+                            <div class="col-sm-6 mb-3">
+                                <label class="form-label" for="number">Phone Number</label>
+                                
+                                <input type="text" class="form-control" name="number">
+                            </div>
+
+                            <div class="col-sm-12 mb-3">
+                                <label class="form-label" for="text_area">Write Your Message:</label>
+                                
+                                <textarea class="form-control" id="text_area" rows="3"></textarea>
+                            </div>
+
+                            <div class="col-sm-12 mb-3">
+                                <button type="submit" class="btn btn-primary">Submit</button>
+                            </div>
+                        </div>
+                    </form>    
+                </div> 
+            
+            </div>
+        </section>
+
+    <!--End of form-->
+
+
+    <!--Start of footer-->
+    
+       <footer class="border-top py-5">
+            <div class="container">
+                 <div class="row d-flex align-items-center">
+                    <div class-"col-lg-6">
+                         <h5> Join Our Newsletter!!</h5>
+                         <p>To learn about new updates or changes</p>
+            </div>
+            <!--second column-->
+                    <div class="col-lg-6">
+                         <form class="d-flex gap-2">
+                        <label for="email_footer">Email address</label>
+                            <input type="email" class="form-control" id="email_footer" placeholder="example@email.com">
+                             <input type="submit" value="Subscribe!" />
+                            <p></p>
+
+                            </form>
+                     </div>
+            </div>
+
+        <div class="row d-flex justify-content-between pt-3 mt-4 border-top">
+            <span>&copy;2026 Education Access Alliance </span>
+                 <div class="d-flex gap-3">
+                    <a href="#">privacy</a>
+                    <a href="#">terms</a>
+                </div>
+         </div>
+        </div>
+
+    </footer>
+
+
+    <!--End of footer-->
+
+
+
+
+
+    </body>
+</html>
